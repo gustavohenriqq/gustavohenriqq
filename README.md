@@ -16,7 +16,7 @@
 
 Sou técnico financeiro e logístico na **AMBEV S.A**, onde construí do zero o dashboard de controle de devoluções em **Power BI** (mais de 30 medidas DAX, atualiza sozinho a partir de uma planilha no SharePoint), que substituiu um report 100% manual e hoje é usado pela gestão, e o relatório do Book OBZ (orçamento base zero), também em uso.
 
-Fora do trabalho, construo projetos de **dados de ponta a ponta**. O mais completo é o pipeline da **Olist**: 99.441 pedidos, dbt com 93 testes, Power BI conferido contra o SQL, modelo de previsão avaliado com honestidade e um agente de IA que responde em português mostrando o SQL. Agora estou no **Radar dos Ônibus de BH**: o coletor que grava o GPS dos ônibus a cada 30 segundos já está no ar, e PySpark, Delta Lake e Airflow entram nas próximas fases.
+Fora do trabalho, construo projetos de **dados de ponta a ponta**. O mais completo é o pipeline da **Olist**: 99.441 pedidos, dbt com 130 testes, Power BI conferido contra o SQL, modelo de previsão avaliado com honestidade e um agente de IA que responde em português mostrando o SQL. Depois veio o **Radar dos Ônibus de BH**: coleta 24/7 do GPS dos ônibus, PySpark, Delta Lake, dbt, Airflow, um modelo de ML avaliado contra uma regra simples e um painel público. E a **previsão auditada do Brasileirão**: 9.484 jogos e um modelo comparado com o mercado de apostas.
 
 ---
 
@@ -24,8 +24,9 @@ Fora do trabalho, construo projetos de **dados de ponta a ponta**. O mais comple
 
 | Projeto | Stack | Links |
 |---|---|---|
-| **Pipeline de Dados Olist** · 99 mil pedidos, atraso que derruba a nota de 4,29 para 2,72, dbt com 93 testes, Power BI, ML e agente de IA | `Python` `dbt` `PostgreSQL` `Power BI` `Streamlit` | [Repo](https://github.com/gustavohenriqq/pipeline-olist) · [Painel e agente](https://painel-olist.streamlit.app/) |
-| **Radar dos Ônibus de BH** (em andamento) · coletor 24/7 do GTFS-Realtime a cada 30 s, compactação horária com zstd, alerta externo e 36 testes; 51.772 coletas, 99,934% de cobertura e 0 arquivos corrompidos. Próximas fases: PySpark, Delta Lake, dbt, Airflow e ML | `Python` `GTFS-Realtime` `zstd` | [Repo](https://github.com/gustavohenriqq/radar-onibus-bh) |
+| **Pipeline de Dados Olist** · 99 mil pedidos, atraso que derruba a nota de 4,29 para 2,72, dbt com 130 testes, Power BI, ML e agente de IA | `Python` `dbt` `PostgreSQL` `Power BI` `Streamlit` | [Repo](https://github.com/gustavohenriqq/pipeline-olist) · [Painel e agente](https://painel-olist.streamlit.app/) |
+| **Radar dos Ônibus de BH** · fases 0 a 6 prontas: coleta 24/7, silver em PySpark e Delta Lake (87,6 milhões de posições), gold em dbt, Airflow a cada hora, ML e painel público, com 143 testes. A irregularidade soma 2,9 min à espera em dia útil, e 20 linhas concentram 55% disso | `Python` `PySpark` `Delta Lake` `dbt` `Airflow` `Streamlit` | [Repo](https://github.com/gustavohenriqq/radar-onibus-bh) · [Painel](https://radar-onibus-bh.streamlit.app/) |
+| **Brasileirão: previsão auditada** · 9.484 jogos da Série A; sem torcida, a vantagem do mandante caiu de 0,80 para 0,44 ponto por jogo; modelo comparado com o mercado de apostas | `Python` `dbt` `PostgreSQL` `Power BI` | [Repo](https://github.com/gustavohenriqq/brasileirao-previsao-auditada) |
 | **Pipeline de Dados Copa do Mundo 2026** · 6 fontes, modelagem dbt e dashboard de 11 páginas | `Python` `pandas` `dbt` `PostgreSQL` `Looker` | [Repo](https://github.com/gustavohenriqq/world-cup-2026-data-pipeline) · [Dashboard](https://datastudio.google.com/reporting/5de5a394-bffa-4065-900f-eba800e4ee9a) |
 | **Dashboard de Devoluções AMBEV** · em produção, mais de 30 medidas DAX, atualiza sozinho a partir de uma planilha no SharePoint | `Power BI` `DAX` `Power Query` `SharePoint` | 🔒 Privado (confidencialidade) |
 | **Book OBZ em Power BI AMBEV** · relatório do Orçamento Base Zero com 8 páginas, em uso, lido de planilha no SharePoint, PBIP gerado por script e atualização de 16 min para 49 s | `Power BI` `DAX` `Power Query` `Python` | 🔒 Privado (confidencialidade) |
@@ -43,12 +44,13 @@ Fora do trabalho, construo projetos de **dados de ponta a ponta**. O mais comple
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![scikit-learn (básico)](https://img.shields.io/badge/scikit--learn%20%28b%C3%A1sico%29-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![PySpark (básico)](https://img.shields.io/badge/PySpark%20%28b%C3%A1sico%29-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Airflow (básico)](https://img.shields.io/badge/Airflow%20%28b%C3%A1sico%29-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 
 **Banco de dados e cloud**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 **Desenvolvimento**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -72,7 +74,7 @@ Fora do trabalho, construo projetos de **dados de ponta a ponta**. O mais comple
 
 - 🎓 Cursando **Ciência da Computação** na UNA Sete Lagoas (conclusão em dez/2027)
 - 💼 Técnico Financeiro/Logístico na **AMBEV S.A**
-- 🚌 Construindo o **Radar dos Ônibus de BH**: coletor 24/7 no ar; PySpark, Delta Lake e Airflow nas próximas fases
+- 🚌 **Radar dos Ônibus de BH**: fases 0 a 6 prontas, com painel público
 - 🟡 **Google Student Ambassador 2026**, levando IA generativa (Gemini) para a comunidade
 - 📊 **Google Data Analytics Professional** (Coursera), em andamento (5 de 8 cursos)
 - ☁️ **AWS Cloud Fundamentals** (AWS Treina Brasil)
